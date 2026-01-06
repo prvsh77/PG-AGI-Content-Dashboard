@@ -2,7 +2,6 @@
 
 A modern, feature-rich content dashboard built with Next.js, TypeScript, Redux Toolkit, and Tailwind CSS. This application provides users with a personalized feed of news, recommendations, and social media posts.
 
-![Dashboard Preview](https://via.placeholder.com/1200x600?text=Dashboard+Preview)
 
 ## ✨ Features
 
@@ -334,7 +333,7 @@ This project is licensed under the MIT License.
 
 ## 👥 Authors
 
-- Your Name - [GitHub](https://github.com/yourusername)
+- M Prashant Rao - [GitHub](https://github.com/prvsh77)
 
 ## 🙏 Acknowledgments
 
